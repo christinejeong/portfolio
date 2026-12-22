@@ -265,6 +265,13 @@
 
         #final-demo-title { scroll-margin-top: 100px; }
 
+        .demo-language {
+            font: 700 1.25rem/1.4 var(--font-display);
+            color: var(--text);
+            margin-top: 12px;
+        }
+        #english-demo { scroll-margin-top: 100px; margin-top: 42px; }
+        .demo-language + .project-video { margin: 14px auto; background: #080b10; }
         /* Video Styling */
         .project-video {
             width: 100%;
@@ -556,13 +563,21 @@
 
         <section class="content-section" aria-labelledby="final-demo-title">
             <h2 class="section-title" id="final-demo-title">Final Demo</h2>
+            <h3 class="demo-language" lang="en">Korean original</h3>
             <iframe class="project-video"
                 src="https://www.youtube.com/embed/5xKviYHZJpc"
-                title="Final Demo — A.X K1 Agent Demo"
+                title="A.X K1 Agent Demo in Korean"
                 referrerpolicy="strict-origin-when-cross-origin"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                 allowfullscreen></iframe>
             <p class="section-text"><a href="https://www.youtube.com/watch?v=5xKviYHZJpc" target="_blank" rel="noopener">Watch on YouTube ↗</a></p>
+
+            <h3 class="demo-language" id="english-demo">English dub</h3>
+            <video class="project-video" controls playsinline preload="metadata"
+                aria-labelledby="english-demo" poster="Rebellions_SKT_English.jpg"
+                src="Rebellions_SKT_English.mp4">
+                <a href="Rebellions_SKT_English.mp4">Watch the English dub</a>
+            </video>
         </section>
 
         <div class="content-section">
